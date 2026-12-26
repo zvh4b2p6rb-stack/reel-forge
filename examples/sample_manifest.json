@@ -1,0 +1,13 @@
+{
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "caption": "Zlatibor 9:16 Preview",
+  "items": [
+    {
+      "type": "image",
+      "path": "sample_frame.jpg",
+      "duration": 2.5
+    }
+  ]
+}
